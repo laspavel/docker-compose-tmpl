@@ -16,7 +16,7 @@ netaddr==0.7.19
 openpyxl==3.0.3
 ply==3.11
 pyasn1==0.4.8
-pycryptodomex==3.9.7
+pycryptodomex==3.19.1
 pymssql==2.2.1
 pysmi==0.3.4
 pysnmp==4.4.12
